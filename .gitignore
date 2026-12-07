@@ -1,0 +1,16 @@
+# Raw CFPB data (too large for GitHub)
+data/raw/
+*.zip
+*.csv
+
+# Generated files
+analysis/*.html
+analysis/*_cache/
+analysis/*_files/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+.DS_Store
